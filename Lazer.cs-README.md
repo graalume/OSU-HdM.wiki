@@ -1,0 +1,3 @@
+Here are the instruction for implementing the Lazer.cs file within Unity in order to see Infrared style dots...
+
+*WALKTHROUGH HERE*
